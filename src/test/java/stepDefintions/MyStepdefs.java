@@ -33,7 +33,33 @@ public class MyStepdefs {
         WebElement surname = driver.findElement(By.id("member_lastname"));
         surname.sendKeys("Berg");
 
-       //  WebElement Email =
+        WebElement email = driver.findElement(By.id("member_emailaddress"));
+        email.sendKeys("Richardberg808@gmail.com");
+
+        WebElement confirm = driver.findElement(By.id("member_confirmemailaddress"));
+        confirm.sendKeys("Richardberg808@gmail.com");
+
+        WebElement password = driver.findElement(By.id("signupunlicenced_password"));
+        password.sendKeys("Password123");
+
+        WebElement retype = driver.findElement(By.id("signupunlicenced_confirmpassword"));
+        retype.sendKeys("Password123");
+
+        driver.findElement(By.cssSelector("label[for='signup_basketballrole_19']")).click();
+
+        driver.findElement(By.cssSelector("label[for='sign_up_25']")).click();
+
+        driver.findElement(By.cssSelector("label[for='sign_up_26']")).click();
+
+        driver.findElement(By.cssSelector("label[for='fanmembersignup_agreetocodeofethicsandconduct']")).click();
+
+        driver.findElement(By.name("join")).click();
+
+
+
+
+
+
 
     }
 
